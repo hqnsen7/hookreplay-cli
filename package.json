@@ -1,0 +1,13 @@
+{
+  "name": "hookreplay-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Replay signed webhook payloads to a local endpoint.",
+  "author": "hqnsen7",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/signing.ts && node --experimental-strip-types --check src/replay.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/replay.test.ts",
+    "test": "node --experimental-strip-types --test tests/replay.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  }
+}
